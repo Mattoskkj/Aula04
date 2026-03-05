@@ -25,7 +25,7 @@ namespace Aula04
         decimal custoPorKm = custoTotal / distanciaKm;
     
 
-      //  Console.WriteLine(" Resumo da Viagem");
+        Console.WriteLine(" Resumo da Viagem");
         Console.WriteLine($"Litros necessários: {litrosNecessarios} L");
         Console.WriteLine($"Custo total: R$ {custoTotal}");
         Console.WriteLine($"Custo por km: R$ {custoPorKm}");
